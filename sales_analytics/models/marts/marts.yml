@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: fct_customer_orders
+    columns:
+      - name: order_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+  - name: kpi_monthly_revenue
+    columns:
+      - name: gross_revenue
+        tests:
+          - accepted_values:
+              values: [0] # This is a placeholder; better to use a custom test
+          # Better yet, use the dbt_utils package for 'expression_is_true'

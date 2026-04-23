@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: tpch
+    loader: snowflake
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF1
+    description: "Raw TPC-H sample data provided by Snowflake"
+    tables:
+      - name: orders
+        description: "Contains all order transactions"
+      - name: customer
+        description: "Contains customer profile information"
+      - name: lineitem
+        description: "Contains the actual dollar amounts for each product"

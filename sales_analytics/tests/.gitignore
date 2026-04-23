@@ -1,0 +1,11 @@
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+
+# Environments
+venv/
+.env
+
+# Credentials (CRITICAL)
+profiles.yml
